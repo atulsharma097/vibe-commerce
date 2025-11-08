@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Environment variables
+.env
+
+# Build outputs
+dist/
+build/
+Frontend/node_modules/
+Backend/node_modules/
+
+# ignore node_modules in front/back
+Frontend/node_modules/
+Backend/node_modules/
